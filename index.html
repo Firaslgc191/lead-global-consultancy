@@ -1,129 +1,220 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lead Global Consultancy</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      line-height: 1.6;
-      color: #333;
-      background-color: #f9f9f9;
-    }
-    header {
-      background-color: #004080;
-      color: #fff;
-      padding: 20px 0;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2rem;
-    }
-    header p {
-      margin: 5px 0 0;
-      font-size: 1.1rem;
-    }
-    nav {
-      background-color: #0066cc;
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-    }
-    nav a {
-      color: #fff;
-      text-decoration: none;
-      padding: 10px 15px;
-    }
-    nav a:hover {
-      background-color: #004080;
-      border-radius: 5px;
-    }
-    section {
-      padding: 40px 20px;
-      max-width: 1000px;
-      margin: auto;
-    }
-    h2 {
-      color: #004080;
-      margin-bottom: 20px;
-    }
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-    }
-    ul li {
-      margin-bottom: 10px;
-      padding-left: 20px;
-      position: relative;
-    }
-    ul li::before {
-      content: "✔";
-      position: absolute;
-      left: 0;
-      color: #0066cc;
-    }
-    footer {
-      background-color: #004080;
-      color: #fff;
-      text-align: center;
-      padding: 20px 0;
-      margin-top: 40px;
-    }
-    .contact-btn {
-      display: inline-block;
-      background-color: #0066cc;
-      color: #fff;
-      text-decoration: none;
-      padding: 10px 20px;
-      border-radius: 5px;
-      margin-top: 20px;
-    }
-    .contact-btn:hover {
-      background-color: #004080;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lead Global Consultancy</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f7f9;
+    color: #333;
+  }
+
+  /* Header & Navigation */
+  header {
+    background: linear-gradient(135deg, #004080, #0066cc);
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px 50px 20px;
+  }
+  header h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+  }
+  header p {
+    font-size: 1.3rem;
+  }
+  nav {
+    display: flex;
+    justify-content: center;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  nav a {
+    color: #004080;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-weight: bold;
+  }
+  nav a:hover {
+    color: #0066cc;
+    border-bottom: 3px solid #0066cc;
+  }
+
+  /* Hero Section */
+  .hero {
+    background: url('https://images.unsplash.com/photo-1605902711622-cfb43c4437cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8Y29ycG9yYXRlJTIwY29uc3VsdGluZ3xlbnwwfHwwfHw%3D&ixlib=rb-4.0.3&q=80&w=1080') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 120px 20px;
+  }
+  .hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+  }
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+  }
+  .hero .cta-btn {
+    background-color: #ff9800;
+    color: #fff;
+    padding: 15px 30px;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  .hero .cta-btn:hover {
+    background-color: #e68900;
+  }
+
+  /* Sections */
+  section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+  }
+  section h2 {
+    color: #004080;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+  }
+
+  /* Services Cards */
+  .services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+  }
+  .service-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+  }
+  .service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  }
+  .service-card h3 {
+    color: #0066cc;
+    margin-bottom: 15px;
+  }
+
+  /* Contact Section */
+  .contact-info {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1.1rem;
+  }
+  .contact-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #0066cc;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .contact-btn:hover {
+    background-color: #004080;
+  }
+
+  /* Footer */
+  footer {
+    background-color: #004080;
+    color: #fff;
+    text-align: center;
+    padding: 25px 20px;
+  }
+</style>
 </head>
 <body>
-  <header>
-    <h1>Lead Global Consultancy</h1>
-    <p>Connecting UK Expats & Pension Holders Worldwide</p>
-  </header>
 
-  <nav>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header>
+  <h1>Lead Global Consultancy</h1>
+  <p>Connecting UK Expats & Pension Holders Worldwide</p>
+</header>
 
-  <section id="about">
-    <h2>About Us</h2>
-    <p>We help financial advisors and expat service providers reach verified UK pension holders living abroad—so you can engage the right audience with confidence.</p>
-  </section>
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
 
-  <section id="services">
-    <h2>Our Focus Areas</h2>
-    <ul>
-      <li>SIPPs (Self-Invested Personal Pensions)</li>
-      <li>QROPS (Qualifying Recognised Overseas Pension Schemes)</li>
-      <li>Investment Management</li>
-      <li>Offshore Savings & Regular Investments</li>
-      <li>Tax Planning & Education Planning</li>
-      <li>Inheritance Planning (IHT)</li>
-      <li>High Net Worth Individuals</li>
-    </ul>
-  </section>
+<!-- Hero Section -->
+<div class="hero">
+  <h2>Helping Financial Advisors Connect with Verified UK Expats</h2>
+  <p>Engage your ideal clients worldwide with confidence and precision.</p>
+  <a href="#contact" class="cta-btn">Get Started Today</a>
+</div>
 
-  <section id="contact">
-    <h2>Contact Us</h2>
-    <p>If your goal is to deliver tailored financial solutions to UK expats and high-net-worth clients worldwide, we provide the data and insights to connect directly with your ideal prospects.</p>
+<section id="about">
+  <h2>About Us</h2>
+  <p style="text-align:center; max-width: 800px; margin:auto;">
+    We help financial advisors and expat service providers reach verified UK pension holders living abroad—so you can engage the right audience with confidence.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Our Focus Areas</h2>
+  <div class="services">
+    <div class="service-card">
+      <h3>SIPPs</h3>
+      <p>Self-Invested Personal Pensions for personalized retirement solutions.</p>
+    </div>
+    <div class="service-card">
+      <h3>QROPS</h3>
+      <p>Qualifying Recognised Overseas Pension Schemes for global expat clients.</p>
+    </div>
+    <div class="service-card">
+      <h3>Investment Management</h3>
+      <p>Tailored strategies to grow and protect high-net-worth portfolios.</p>
+    </div>
+    <div class="service-card">
+      <h3>Offshore Savings</h3>
+      <p>Regular investments and savings plans for international clients.</p>
+    </div>
+    <div class="service-card">
+      <h3>Tax & Education Planning</h3>
+      <p>Optimizing tax obligations and planning for future education needs.</p>
+    </div>
+    <div class="service-card">
+      <h3>Inheritance Planning (IHT)</h3>
+      <p>Strategic planning for wealth transfer and estate optimization.</p>
+    </div>
+    <div class="service-card">
+      <h3>High Net Worth Individuals</h3>
+      <p>Connecting with premium clients globally for bespoke financial solutions.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p style="text-align:center; max-width: 800px; margin:auto;">
+    If your goal is to deliver tailored financial solutions to UK expats and high-net-worth clients worldwide, we provide the data and insights to connect directly with your ideal prospects.
+  </p>
+  <div class="contact-info">📞 +94 76 55 22 36</div>
+  <div style="text-align:center;">
     <a href="mailto:info@yourdomain.com" class="contact-btn">Get in Touch</a>
-  </section>
+  </div>
+</section>
 
-  <footer>
-    &copy; 2025 Lead Global Consultancy. All rights reserved.
-  </footer>
+<footer>
+  &copy; 2025 Lead Global Consultancy. All rights reserved. | 📞 +94 76 55 22 36
+</footer>
+
 </body>
 </html>
